@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio — João Souto</title>
+  <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="container">
+      <a href="#hero" class="nav-brand">
+        <img src="img/logo-icon.png" alt="Icon SoutoTech" class="logo">
+        <span class="nav-logo">SoutoTech</span>
+      </a>
+      <button class="nav-hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="container">
+      <h1>
+        <span class="name">João Souto<br></span>
+        <span class="role">Analista de Suporte Técnico e NOC Desenvolvedor de Sistemas</span>
+      </h1>
+      <p class="hero-desc">Infra, código e confiabilidade. Construindo o caminho pra SRE/DevOps.</p>
+      <div class="hero-badges">
+        <span class="badge green">Linux</span>
+        <span class="badge green">Docker</span>
+        <span class="badge green">Asterisk</span>
+        <span class="badge green">Apache</span>
+        <span class="badge green">MySQL</span>
+        <span class="badge blue">VoIP / SIP / PJSIP</span>
+        <span class="badge blue">TCP/IP</span>
+        <span class="badge blue">HTTP / HTTPS</span>
+        <span class="badge blue">DNS</span>
+        <span class="badge blue">SSH</span>
+        <span class="badge blue">VPN</span>
+        <span class="badge blue">Zabbix</span>
+        <span class="badge blue">Grafana</span>
+        <span class="badge red">Git</span>
+        <span class="badge red">Python</span>
+        <span class="badge red">Bash</span>
+        <span class="badge red">PHP</span>
+        <span class="badge red">Java</span>
+        <span class="badge red">HTML / CSS / JS</span>
+        <span class="badge red">SQL</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">Ver projetos →</a>
+        <a href="curriculo.pdf" download class="btn btn-ghost">⬇ Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header fade-up">
+        <h2>Quem sou <span>eu</span></h2>
+      </div>
+      <div class="about-grid fade-up">
+        <div class="about-text">
+          <p>Atuo com <strong>suporte técnico</strong> e <strong>monitoramento de sistemas</strong>, trabalhando próximo das áreas de desenvolvimento e infraestrutura para garantir a estabilidade e o funcionamento dos serviços.</p>
+          <p>No dia a dia realizo análise e tratativa de incidentes, monitoramento de ambientes e suporte a sistemas críticos, especialmente em plataformas de <strong>telecomunicações</strong> e <strong>atendimento digital</strong>.</p>
+          <p>Tenho experiência com <strong>desenvolvimento de software</strong> e utilizo programação para automação de rotinas operacionais, análise de problemas e melhor entendimento do funcionamento das aplicações.</p>
+          <p>Fora do trabalho, costumo estudar e testar tecnologias em laboratório, explorando ferramentas de infraestrutura, redes e desenvolvimento para ampliar minha visão sobre como sistemas são construídos, operados e mantidos.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-num">1+</div>
+            <div class="stat-label">Ano atuando com Suporte Técnico e NOC</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-num">3+</div>
+            <div class="stat-label">Anos desenvolvendo sistemas</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-num">1+</div>
+            <div class="stat-label">Ano contribuindo para a melhoria contínua do NOC</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">Curiosidade por sistemas e infraestrutura</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header fade-up">
+        <h2>Projetos em <span>destaque</span></h2>
+      </div>
+      <div class="projects-grid fade-up">
+        <a href="#" class="project-card red">
+          <div class="project-header">
+            <div class="project-icon">🐧</div>
+            <span class="project-arrow">↗</span>
+          </div>
+          <div class="project-name">safe-capture</div>
+          <div class="project-desc">Solução para agendamento e gerenciamento de capturas e logs de diagnóstico em ambientes VoIP/telecom, com proteção contra uso excessivo de disco.</div>
+          <div class="project-tags">
+            <span class="tag">Script bash</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Systemd</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header fade-up">
+        <h2>Vamos <span>conversar</span></h2>
+      </div>
+      <div class="contact-grid fade-up">
+        <div class="contact-text">
+          <p>Estou aberto a novas conexões, freelas, colaborações em projetos open source e qualquer papo sobre infra, SRE ou automação.</p>
+          <a href="curriculo.pdf" download class="btn btn-primary">⬇ Download CV</a>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:joaosouto0@outlook.com" class="contact-link">
+            <span class="contact-link-icon">✉</span>
+            <div class="contact-link-content">
+              <span class="contact-link-label">Email</span>
+              <span>joaosouto0@outlook.com</span>
+            </div>
+          </a>
+          <a href="https://github.com/SoutoTech" target="_blank" class="contact-link">
+            <span class="contact-link-icon">⌥</span>
+            <div class="contact-link-content">
+              <span class="contact-link-label">GitHub</span>
+              <span>github.com/SoutoTech</span>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/joao-pedro-souto/" target="_blank" class="contact-link">
+            <span class="contact-link-icon">in</span>
+            <div class="contact-link-content">
+              <span class="contact-link-label">LinkedIn</span>
+              <span>www.linkedin.com/in/joao-pedro-souto/</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container-center">
+      <div class="footer-text">© 2026 <span>João Souto</span> — Feito com HTML, CSS, JS & café</div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+
+</body>
+</html>
